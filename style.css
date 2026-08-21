@@ -1,7 +1,7 @@
 body {
     font-family: Times New Roman, Times, serif;
     margin: 30px;
-    background-image: linear-gradient(to bottom, rgb(184, 47, 47), rgb(82, 82, 82));
+    background-image: linear-gradient(to bottom, rgb(44, 37, 37), rgb(82, 82, 82));
     min-height: 100vh;
 }
 
@@ -55,9 +55,22 @@ p {
     border: 2px solid #000000;
 }
 
+.project-container {
+    display: flex;
+    gap: 80px;
+}
+
 .projects h3{
     color: rgb(36, 37, 81);
     text-decoration: underline;
+}
+
+.project-item {
+    background-color: rgb(201, 201, 201);
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    flex: 1;
 }
 
 .technical-skills {
@@ -76,6 +89,10 @@ p {
     
 }
 
+.github-hyperlink {
+    color: rgb(108, 137, 194);
+}
+
 .contact {
     background-color: rgb(201, 201, 201);
     padding: 20px;
@@ -84,4 +101,10 @@ p {
 .contact p {
     text-align: center;
 
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
 }
